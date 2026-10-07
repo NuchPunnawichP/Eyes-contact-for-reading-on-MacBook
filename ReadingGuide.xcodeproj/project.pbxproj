@@ -1,0 +1,397 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* ReadingGuideApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000001 /* ReadingGuideApp.swift */; };
+		A10000000000000000000002 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000002 /* AppModel.swift */; };
+		A10000000000000000000003 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000003 /* Models.swift */; };
+		A10000000000000000000004 /* ReadingProgressEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000004 /* ReadingProgressEngine.swift */; };
+		A10000000000000000000005 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000005 /* ContentView.swift */; };
+		A10000000000000000000006 /* PermissionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000006 /* PermissionManager.swift */; };
+		A10000000000000000000007 /* AccessibilityTextProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000007 /* AccessibilityTextProvider.swift */; };
+		A10000000000000000000008 /* EyeTrackerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000008 /* EyeTrackerService.swift */; };
+		A10000000000000000000009 /* ReadingOverlayController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000009 /* ReadingOverlayController.swift */; };
+		A1000000000000000000000A /* CalibrationOverlayController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000A /* CalibrationOverlayController.swift */; };
+		A1000000000000000000000B /* OCRTextProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000B /* OCRTextProvider.swift */; };
+		A1000000000000000000000C /* ReadingProgressEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000C /* ReadingProgressEngineTests.swift */; };
+		A1000000000000000000000D /* CalibrationSolverTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000D /* CalibrationSolverTests.swift */; };
+		A1000000000000000000000E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000010 /* Assets.xcassets */; };
+		A1000000000000000000000F /* ReadingOverlayControllerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000012 /* ReadingOverlayControllerTests.swift */; };
+		A10000000000000000000010 /* Webcam3DGazeEstimator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000013 /* Webcam3DGazeEstimator.swift */; };
+		A10000000000000000000011 /* Webcam3DGazeEstimatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000014 /* Webcam3DGazeEstimatorTests.swift */; };
+		A10000000000000000000012 /* ThirdPartyNotices.txt in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000015 /* ThirdPartyNotices.txt */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		AA0000000000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A80000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A50000000000000000000001;
+			remoteInfo = ReadingGuide;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A20000000000000000000000 /* ReadingGuide.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ReadingGuide.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A20000000000000000000001 /* ReadingGuideApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadingGuideApp.swift; sourceTree = "<group>"; };
+		A20000000000000000000002 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		A20000000000000000000003 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		A20000000000000000000004 /* ReadingProgressEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadingProgressEngine.swift; sourceTree = "<group>"; };
+		A20000000000000000000005 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A20000000000000000000006 /* PermissionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionManager.swift; sourceTree = "<group>"; };
+		A20000000000000000000007 /* AccessibilityTextProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccessibilityTextProvider.swift; sourceTree = "<group>"; };
+		A20000000000000000000008 /* EyeTrackerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EyeTrackerService.swift; sourceTree = "<group>"; };
+		A20000000000000000000009 /* ReadingOverlayController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadingOverlayController.swift; sourceTree = "<group>"; };
+		A2000000000000000000000A /* CalibrationOverlayController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalibrationOverlayController.swift; sourceTree = "<group>"; };
+		A2000000000000000000000B /* OCRTextProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRTextProvider.swift; sourceTree = "<group>"; };
+		A2000000000000000000000C /* ReadingProgressEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadingProgressEngineTests.swift; sourceTree = "<group>"; };
+		A2000000000000000000000D /* CalibrationSolverTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalibrationSolverTests.swift; sourceTree = "<group>"; };
+		A2000000000000000000000E /* ReadingGuideTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ReadingGuideTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A2000000000000000000000F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A20000000000000000000010 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A20000000000000000000011 /* ReadingGuideLogo.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ReadingGuideLogo.png; sourceTree = "<group>"; };
+		A20000000000000000000012 /* ReadingOverlayControllerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadingOverlayControllerTests.swift; sourceTree = "<group>"; };
+		A20000000000000000000013 /* Webcam3DGazeEstimator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Webcam3DGazeEstimator.swift; sourceTree = "<group>"; };
+		A20000000000000000000014 /* Webcam3DGazeEstimatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Webcam3DGazeEstimatorTests.swift; sourceTree = "<group>"; };
+		A20000000000000000000015 /* ThirdPartyNotices.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = ThirdPartyNotices.txt; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A30000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A30000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A40000000000000000000000 = {
+			isa = PBXGroup;
+			children = (
+				A40000000000000000000001 /* ReadingGuide */,
+				A40000000000000000000006 /* ReadingGuideTests */,
+				A40000000000000000000002 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A40000000000000000000001 /* ReadingGuide */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000001 /* ReadingGuideApp.swift */,
+				A2000000000000000000000F /* Info.plist */,
+				A20000000000000000000010 /* Assets.xcassets */,
+				A20000000000000000000002 /* AppModel.swift */,
+				A20000000000000000000003 /* Models.swift */,
+				A20000000000000000000004 /* ReadingProgressEngine.swift */,
+				A40000000000000000000003 /* Views */,
+				A40000000000000000000004 /* Services */,
+				A40000000000000000000005 /* Overlay */,
+				A40000000000000000000007 /* Resources */,
+			);
+			path = ReadingGuide;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000002 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000000 /* ReadingGuide.app */,
+				A2000000000000000000000E /* ReadingGuideTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000003 /* Views */ = {
+			isa = PBXGroup;
+			children = (A20000000000000000000005 /* ContentView.swift */);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000004 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000006 /* PermissionManager.swift */,
+				A20000000000000000000007 /* AccessibilityTextProvider.swift */,
+				A20000000000000000000008 /* EyeTrackerService.swift */,
+				A20000000000000000000013 /* Webcam3DGazeEstimator.swift */,
+				A2000000000000000000000B /* OCRTextProvider.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000005 /* Overlay */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000009 /* ReadingOverlayController.swift */,
+				A2000000000000000000000A /* CalibrationOverlayController.swift */,
+			);
+			path = Overlay;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000006 /* ReadingGuideTests */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000000C /* ReadingProgressEngineTests.swift */,
+				A2000000000000000000000D /* CalibrationSolverTests.swift */,
+				A20000000000000000000012 /* ReadingOverlayControllerTests.swift */,
+				A20000000000000000000014 /* Webcam3DGazeEstimatorTests.swift */,
+			);
+			path = ReadingGuideTests;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000007 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000011 /* ReadingGuideLogo.png */,
+				A20000000000000000000015 /* ThirdPartyNotices.txt */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A50000000000000000000001 /* ReadingGuide */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A70000000000000000000001 /* Build configuration list for PBXNativeTarget "ReadingGuide" */;
+			buildPhases = (
+				A60000000000000000000001 /* Sources */,
+				A30000000000000000000001 /* Frameworks */,
+				A60000000000000000000002 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = ReadingGuide;
+			productName = ReadingGuide;
+			productReference = A20000000000000000000000 /* ReadingGuide.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A50000000000000000000002 /* ReadingGuideTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A70000000000000000000002 /* Build configuration list for PBXNativeTarget "ReadingGuideTests" */;
+			buildPhases = (
+				A60000000000000000000003 /* Sources */,
+				A30000000000000000000002 /* Frameworks */,
+				A60000000000000000000004 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = (AB0000000000000000000001 /* PBXTargetDependency */);
+			name = ReadingGuideTests;
+			productName = ReadingGuideTests;
+			productReference = A2000000000000000000000E /* ReadingGuideTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A80000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2660;
+				LastUpgradeCheck = 2660;
+				TargetAttributes = {
+					A50000000000000000000001 = { CreatedOnToolsVersion = 26.6; };
+					A50000000000000000000002 = { CreatedOnToolsVersion = 26.6; TestTargetID = A50000000000000000000001; };
+				};
+			};
+			buildConfigurationList = A70000000000000000000000 /* Build configuration list for PBXProject "ReadingGuide" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base);
+			mainGroup = A40000000000000000000000;
+			productRefGroup = A40000000000000000000002 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A50000000000000000000001 /* ReadingGuide */,
+				A50000000000000000000002 /* ReadingGuideTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A60000000000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000000000000000000000E /* Assets.xcassets in Resources */,
+				A10000000000000000000012 /* ThirdPartyNotices.txt in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A60000000000000000000004 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A60000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000001 /* ReadingGuideApp.swift in Sources */,
+				A10000000000000000000002 /* AppModel.swift in Sources */,
+				A10000000000000000000003 /* Models.swift in Sources */,
+				A10000000000000000000004 /* ReadingProgressEngine.swift in Sources */,
+				A10000000000000000000005 /* ContentView.swift in Sources */,
+				A10000000000000000000006 /* PermissionManager.swift in Sources */,
+				A10000000000000000000007 /* AccessibilityTextProvider.swift in Sources */,
+				A10000000000000000000008 /* EyeTrackerService.swift in Sources */,
+				A10000000000000000000010 /* Webcam3DGazeEstimator.swift in Sources */,
+				A10000000000000000000009 /* ReadingOverlayController.swift in Sources */,
+				A1000000000000000000000A /* CalibrationOverlayController.swift in Sources */,
+				A1000000000000000000000B /* OCRTextProvider.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A60000000000000000000003 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000000000000000000000C /* ReadingProgressEngineTests.swift in Sources */,
+				A1000000000000000000000D /* CalibrationSolverTests.swift in Sources */,
+				A1000000000000000000000F /* ReadingOverlayControllerTests.swift in Sources */,
+				A10000000000000000000011 /* Webcam3DGazeEstimatorTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AB0000000000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A50000000000000000000001 /* ReadingGuide */;
+			targetProxy = AA0000000000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A90000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A90000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		A90000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 5;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ReadingGuide/Info.plist;
+				MARKETING_VERSION = 0.2.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.ReadingGuide;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		A90000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 5;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ReadingGuide/Info.plist;
+				MARKETING_VERSION = 0.2.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.ReadingGuide;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		A90000000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.ReadingGuideTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ReadingGuide.app/Contents/MacOS/ReadingGuide";
+			};
+			name = Debug;
+		};
+		A90000000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.ReadingGuideTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ReadingGuide.app/Contents/MacOS/ReadingGuide";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A70000000000000000000000 /* Build configuration list for PBXProject "ReadingGuide" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (A90000000000000000000001 /* Debug */, A90000000000000000000002 /* Release */);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A70000000000000000000001 /* Build configuration list for PBXNativeTarget "ReadingGuide" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (A90000000000000000000003 /* Debug */, A90000000000000000000004 /* Release */);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A70000000000000000000002 /* Build configuration list for PBXNativeTarget "ReadingGuideTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (A90000000000000000000005 /* Debug */, A90000000000000000000006 /* Release */);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A80000000000000000000001 /* Project object */;
+}
